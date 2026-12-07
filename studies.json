@@ -342,7 +342,7 @@
         "ethic": "CER VN 16-17-39"
     },
     "neuropoly_scmrs": {
-        "regex": "^(?P<study>scmrs)_(?P<subject>[0-9]{3})$",
+        "regex": "^(?P<study>scmrs)_(?P<subject>[0-9]{3})p?$",
         "multisession": 0,
         "gid": 1167,
         "gid_name": "neuropoly",
